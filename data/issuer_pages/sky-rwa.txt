@@ -1,0 +1,205 @@
+Sky.money | Put Stablecoins to Work with sUSDS, Vaults & SKY
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Stablecoin yield
+Stake SKY
+Launch App
+sUSDS
+Vaults
+stUSDS
+Sky Ecosystem Rewards
+Fixed Yield
+Launch App
+Stablecoin yield
+sUSDS
+Vaults
+stUSDS
+Sky Ecosystem Rewards
+Fixed Yield
+Stake SKY
+Stablecoins aren’t built to sit still
+Put yours to work through 
+Sky.money
+Get non-custodial access to the largest yield-bearing stablecoin and a set of features built around it.
+Launch App
+Sky Savings Rate
+The Sky Savings Rate is a variable protocol rate funded from aggregate Sky protocol surplus, and it can change over time. sUSDS is not exposure to any specific Agent, borrower, collateral pool, or asset strategy. Sky.money does not control, set, or guarantee the rate. View more details 
+here
+.
+‍
+3.80%
+APY
+stUSDS
+stUSDS yield is generated dynamically through SKY-backed lending within Sky Protocol and is dependent on the Utilization Rate. Sky.money does not control, set, or guarantee the rate. All yields are variable.
+18.38%
+APY
+Fixed Yield
+Fixed Yield sUSDS is a third-party integration using Pendle Protocol, with the Sky Savings Rate as the underlying yield source. The rate is market-set; Sky.money does not set, control, or guarantee it. The rate is fixed only if you hold to the maturity date. Exiting before maturity means selling at the prevailing market price, which may be above or below your entry. View more details 
+here
+.
+4.88%
+APY
+Vaults
+Vaults are curated by Sky.money and run on Morpho vault contracts. Sky.money selects the lending markets each vault may use and sets exposure limits; it does not hold vault assets. The rate is variable and market-set, depending on borrowing demand and conditions in each underlying market. Sky.money does not set or guarantee it, and it is not a protocol rate set by Sky governance. View more details 
+here
+.
+Up to
+10.37%
+APY
+How hard your stablecoins work is up to you
+sUSDS
+The world's largest yield-bearing stablecoin
+Access the Sky Savings Rate. From the protocol that has been actively working on stablecoin infrastructure since 2017. Instant liquidity, zero fees.
+Sky Savings Rate
+The Sky Savings Rate is a variable protocol rate funded from aggregate Sky protocol surplus, and it can change over time. sUSDS is not exposure to any specific Agent, borrower, collateral pool, or asset strategy. Sky.money does not control, set, or guarantee the rate. View more details 
+here
+.
+‍
+3.80%
+APY
+Total sUSDS Supply
+3.15B
+Access sUSDS
+Fixed Yield
+Fixed Yield on your stablecoins
+Your rate is fixed when you supply. Hold to the maturity date and that rate is what you receive. 
+Fixed Yield
+Fixed Yield sUSDS is a third-party integration using Pendle Protocol, with the Sky Savings Rate as the underlying yield source. The rate is market-set; Sky.money does not set, control, or guarantee it. The rate is fixed only if you hold to the maturity date. Exiting before maturity means selling at the prevailing market price, which may be above or below your entry. View more details 
+here
+.
+4.88%
+APY
+Maturity Date
+Nov 26th
+Access Fixed Yield
+Vaults
+Diversified stablecoin strategies
+Deploy USDS, USDC or USDT across a range of vaults running on Morpho.
+Vaults
+Vaults are curated by Sky.money and run on Morpho vault contracts. Sky.money selects the lending markets each vault may use and sets exposure limits; it does not hold vault assets. The rate is variable and market-set, depending on borrowing demand and conditions in each underlying market. Sky.money does not set or guarantee it, and it is not a protocol rate set by Sky governance. View more details 
+here
+.
+Up to
+10.37%
+APY
+Supply your stablecoins
+stUSDS
+Advanced risk capital
+Supply the liquidity that backs SKY-collateralized borrowing and accrue the variable stUSDS rate.
+stUSDS
+stUSDS yield is generated dynamically through SKY-backed lending within Sky Protocol and is dependent on the Utilization Rate. Sky.money does not control, set, or guarantee the rate. All yields are variable.
+18.38%
+APY
+Total stUSDS Supply
+94.89M
+Access stUSDS
+Sky Ecosystem Rewards
+Receive Sky Ecosystem Rewards
+Supply USDS to receive governance tokens and points from Agents and partners, independent protocols building on Sky.
+SPK Rewards
+Sky Ecosystem Rewards are issued and distributed by independent partners and  Agents working with Sky. Sky.money does not control their issuance, rate, or value; all rewards are variable and subject to market conditions. View more details 
+here
+.
+‍
+5.17%
+APY
+GROVE Rewards
+Sky Ecosystem Rewards are issued and distributed by independent partners and  Agents working with Sky. Sky.money does not control their issuance, rate, or value; all rewards are variable and subject to market conditions. View more details 
+here
+.
+5.30%
+APY
+View Rewards
+1:1 USDC to USDS conversion. Both ways
+Swap anytime. No fees, no slippage. One conversion opens sUSDS, Fixed Yield, stUSDS, Sky Ecosystem Rewards.
+USDS Supply
+Total and circulating supply across USDS and DAI.
+7.57B
+USDS Collateral
+The full market value of the collateral backing of the system, including excess above coverage. The composition of collateral backing USDS obligations can be viewed 
+here
+.
+$10.78B
+Get USDS
+Learn more about what’s backing USDS
+SKY: Vote, Stake, Borrow
+SKY is how you participate in one of the leading protocols in stablecoin efficiency. It is the governance token where staking rewards accrue programmatically.
+Through Sky.money, you can access SKY, stake it to accrue rewards for governance participation, and borrow USDS against your staked SKY for more liquidity.
+Access and stake SKY
+Sky Price
+$0.0446
+Sky Market Cap
+$1.04B
+SKY Stake Rate
+SKY Staking Rewards rate are determined by Sky Governance through decentralized onchain voting. Sky.money does not control, set, or guarantee the rate. All yields are variable.
+‍
+‍
+8.18%
+APY
+Sky.money Highlights
+Fixed Yield Continues Into 2027
+Fixed Yield continues through May 27, 2027. Learn how the next term works, how it compares with variable yield and how matured positions can be redeemed.
+Getting Started
+•
+December 14, 2026
+What Does a Vault Curator Do?
+What does a vault curator do? Learn how DeFi vault curators select lending markets, set supply caps and timelocks, and how curated Sky Vaults work on Sky.money.
+Getting Started
+•
+December 7, 2026
+Fixed vs. Variable Stablecoin Yield
+Fixed stablecoin yield locks a rate to a date; variable yield moves but stays flexible. Compare fixed vs variable APY and pick the one that fits your plans.
+Getting Started
+•
+November 13, 2026
+Your stablecoins don’t have to sit still
+Protocol updates, upcoming launches and everything you need to stay on top of putting your stablecoins to work.
+You have successfully subscribed.
+Oops! Something went wrong while submitting the form.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sky.money is a non-custodial interface operated by Skybase International, an independent Sky Agent. Skybase International does not control Sky Protocol smart contracts or ecosystem governance.
+Put your stablecoins to work
+Launch App
+Follow Sky
+Stablecoin Yield
+sUSDS
+Vaults
+stUSDS
+Sky Ecosystem Rewards
+Fixed Yield
+Participate
+Stake SKY
+Governance
+Community
+Build
+Developer portal
+Github
+Discord
+About
+Blog
+Sky Ecosystem
+Brand Assets
+IMPORTANT DISCLAIMER: Skybase International (Skybase) operates the Sky.money interface as a non-custodial frontend. Skybase does not custody user assets, does not intermediate transactions, and does not exercise control over protocol parameters, governance decisions, or smart contract operations. Skybase International does not guarantee any level of yield, return, or protocol performance. The Sky Savings Rate and all other protocol parameters are determined by SKY token holders through decentralized onchain voting and are subject to change or elimination at any time. Historical rates are not indicative of future rates.
+FORWARD-LOOKING STATEMENTS: This communication contains forward-looking statements reflecting current expectations about future events. These statements are inherently uncertain and not guarantees of future performance.
+© 2026 All rights reserved
+Terms of Use
+Privacy Policy
+User Risk Documentation

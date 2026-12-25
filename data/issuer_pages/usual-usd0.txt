@@ -1,0 +1,396 @@
+Usual Protocol
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Home
+ 
+ 
+Blog
+ 
+Explore
+ 
+Access App
+ 
+ 
+ 
+ 
+Home
+ 
+ 
+Blog
+ 
+Explore
+ 
+Access App
+ 
+ 
+ 
+ 
+Home
+ 
+ 
+Blog
+ 
+Explore
+ 
+Access App
+ 
+ 
+Access App
+ 
+ 
+ 
+Home
+ 
+ 
+ 
+Blog
+ 
+ 
+Explore
+Usual
+ 
+App
+ 
+ 
+Careers
+ 
+Protocol
+ 
+Documentation
+ 
+ 
+Whitepaper
+ 
+ 
+Governance
+ 
+ 
+Transparency
+ 
+Need help?
+ 
+Help center
+ 
+ 
+ 
+Contact us
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Home
+ 
+ 
+Blog
+ 
+Explore
+ 
+Access App
+ 
+Redistributing
+Redistributing
+Redistributing
+the value monopolized
+the value monopolized
+the value monopolized
+by crypto
+by crypto
+by crypto
+giants
+giants
+giants
+A secure, decentralized issuer that takes back the value captured by crypto giants, and redistributes it to the community through $USUAL.
+ 
+Access app
+ 
+ 
+ 
+By 
+Paladin
+By 
+Halborn
+By 
+Spearbit
+By 
+Cantina
+By 
+Sherlock
+Redistributed
+ 
+Loading...
+ 
+Current TVL
+ 
+Loading...
+ 
+DAO Treasury
+ 
+Loading...
+ 
+Market Cap
+ 
+Loading...
+ 
+Staking APY
+ 
+Loading...
+ 
+Locking APY
+ 
+Loading...
+ 
+ 
+ 
+By 
+Paladin
+By 
+Halborn
+By 
+Spearbit
+By 
+Cantina
+By 
+Sherlock
+Redistributed
+ 
+Loading...
+ 
+Current TVL
+ 
+Loading...
+ 
+DAO Treasury
+ 
+Loading...
+ 
+Market Cap
+ 
+Loading...
+ 
+Staking APY
+ 
+Loading...
+ 
+Locking APY
+ 
+Loading...
+ 
+ 
+ 
+By 
+Paladin
+By 
+Halborn
+By 
+Spearbit
+By 
+Cantina
+By 
+Sherlock
+Redistributed
+ 
+Loading...
+ 
+Current TVL
+ 
+Loading...
+ 
+DAO Treasury
+ 
+Loading...
+ 
+Market Cap
+ 
+Loading...
+ 
+Staking APY
+ 
+Loading...
+ 
+Locking APY
+ 
+Loading...
+ 
+ 
+ 
+By 
+Paladin
+By 
+Halborn
+By 
+Spearbit
+By 
+Cantina
+By 
+Sherlock
+Redistributed
+ 
+Loading...
+ 
+Current TVL
+ 
+Loading...
+ 
+DAO Treasury
+ 
+Loading...
+ 
+Market Cap
+ 
+Loading...
+ 
+Staking APY
+ 
+Loading...
+ 
+Locking APY
+ 
+Loading...
+ 
+Why Usual
+Why Usual
+Rebuilding Finance
+for 
+Insiders
+ Users.
+Rebuilding Finance
+for 
+Insiders
+ Users.
+Rebuilding Finance
+for 
+Insiders
+ Users.
+Today’s stablecoin issuers operate like centralized banks, accumulating vast liquidity but rarely distributing value back to users. Meanwhile, crypto tokenomics have fallen short, often benefiting insiders at the expense of long-term value.
+Usual aims to change this dynamic. 
+By giving users ownership of the protocol, Usual ensures value circulates within the community, not just among a few. Every dollar in the system builds real, shared rewards, with 90% of value going back to users. Usual turns users into owners, creating a new, equitable approach to stablecoins and token-based finance.
+Today’s stablecoin issuers operate like centralized banks, accumulating vast liquidity but rarely distributing value back to users. Meanwhile, crypto tokenomics have fallen short, often benefiting insiders at the expense of long-term value.
+Usual aims to change this dynamic. 
+By giving users ownership of the protocol, Usual ensures value circulates within the community, not just among a few. Every dollar in the system builds real, shared rewards, with 90% of value going back to users. Usual turns users into owners, creating a new, equitable approach to stablecoins and token-based finance.
+Our products
+Our products
+Building blocks
+of the new era
+Building blocks
+of the new era
+USD0 for stability, bUSD0 for growth, and $USUAL for governance and revenue-sharing, soon strengthened by yield optimizer, fixed rates, and fixed terms to deliver a unique range of products.
+Stablecoin
++
++
+Stablecoin
++
++
+Yield Optimizer
+coming soon
+Fixed Rates
+coming soon
+Fixed Terms
+coming soon
+ 
+USD0, The Ultimate Fiat Stablecoin
+ 
+The world's first RWA stablecoin that aggregates various US Treasury Bill tokens, providing a secure & permissionless bankruptcy-remote solution unlinked to traditional bank deposits.
+ 
+ 
+TVL
+ 
+Loading...
+ 
+ 
+% Collateralization
+ 
+Loading...
+ 
+ 
+Supercharge USD0
+ 
+Toggle to discover bUSD0, a liquid staking version of USD0, acting like a savings account for Real-World Assets with a 4-year lock-up.
+ 
+ 
+ 
+ 
+ 
+ 
+Efficient & Composable
+Backed 1:1, USD0 is transferable, permissionless, and seamlessly integrates into DeFi and CeFi for maximum efficiency.
+ 
+ 
+Efficient & Composable
+Backed 1:1, USD0 is transferable, permissionless, and seamlessly integrates into DeFi and CeFi for maximum efficiency.
+ 
+ 
+Fully Collateralized​
+USD0 is fully collateralized by diversified short-term T-Bills, eliminating the fractional reserve risks of traditional fiat-backed stablecoins.
+ 
+ 
+<img decoding="async" width="1664" height="1520" sizes="(min-width: 1460px) max(max((min(100vw, 1280px) - 32px) / 3, 50px), calc(100vw - 48px)), (min-width: 810px) and (max-width: 1079.98px) max(max((min(100vw, 1280px) - 32px) / 3, 50px), calc(min(min(100vw, 1280px), 768px) - 48px)), (max-width: 809.98px) max(max((min(100vw, 1280px) - 32px) / 3, 50px), calc(min(100vw, 1280px) - 48px)), (min-width: 1080px) and (max-width: 1199.98px) max(max((min(100vw, 1040px) - 32px) / 3, 50px), calc(100vw - 48px)), (min-width: 1200px) and (max-width: 1459.98px) max(max((min(100vw, 1040px) - 32px) / 3, 50px), calc(100vw - 48px))" srcset="https://framerusercontent.com/images/zc8C1rZUIRoJOu6dGxKV56KCWEY.png?scale-down-to=512&width=1664&

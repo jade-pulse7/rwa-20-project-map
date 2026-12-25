@@ -1,0 +1,530 @@
+Capital markets for compute | USD.AI
+ 
+ 
+ 
+Products
+Solutions
+Resources
+Explore GLX
+Contact Us
+Offerings
+Earn
+Earn yield from AI capex
+Borrow
+Finance your GPU cluster
+Integrate
+Add USD.AI to your platform
+Institutional
+Direct loan purchases
+Platform
+GLX
+Capital markets for compute
+Compute IQ
+Agentic underwriting
+GPU Loans
+Apply for GPU financing
+Digital Assets
+USDai
+The stablecoin for AI payments
+sUSDai
+Trade AI credit onchain
+CHIP
+The pricing engine for AI debt
+GLX
+The GPU Loans Marketplace connects compute loans with institutional capital markets
+Find out how
+For Operators
+Neoclouds
+HPC Operators
+GPU-as-a-Service
+Data Center Operators
+Compute Marketplaces
+AI Companies
+For Institutions
+Private Credit Funds
+Family Offices
+Banks
+Fintech Treasury
+For Partners
+Infrastructure
+Fintech Platforms
+Integrations
+Become a Partner
+Get a quote
+Start a GPU financing request through Borrow.
+Contact Us
+Discover
+Documentation
+Technical guides
+Blog
+Ideas and analysis
+USD.AI on Video
+Talks and explainers
+Research & Reports
+Market research
+Team
+Meet the people
+Learn
+Core concepts
+Transparency
+Reports and disclosures
+Proof of Loans
+Verified loan reports
+For Everyone
+Careers
+Join the team
+Brand Kit
+Logos and guidelines
+Events
+Meet USD.AI
+Bug Bounty
+Report vulnerabilities
+Blog
+Perspectives on AI infrastructure, GPU financing and onchain credit.
+Read the blog
+Products
+Offerings
+Earn
+Earn yield from AI capex
+Borrow
+Finance your GPU cluster
+Integrate
+Add USD.AI to your platform
+Institutional
+Direct loan purchases
+Platform
+GLX
+Capital markets for compute
+Compute IQ
+Agentic underwriting
+GPU Loans
+Apply for GPU financing
+Digital Assets
+USDai
+The stablecoin for AI payments
+sUSDai
+Trade AI credit onchain
+CHIP
+The pricing engine for AI debt
+Solutions
+For Operators
+Neoclouds
+HPC Operators
+GPU-as-a-Service
+Data Center Operators
+Compute Marketplaces
+AI Companies
+For Institutions
+Private Credit Funds
+Family Offices
+Banks
+Fintech Treasury
+For Partners
+Infrastructure
+Fintech Platforms
+Integrations
+Become a Partner
+Resources
+Discover
+Documentation
+Technical guides
+Blog
+Ideas and analysis
+USD.AI on Video
+Talks and explainers
+Research & Reports
+Market research
+Team
+Meet the people
+Learn
+Core concepts
+Transparency
+Reports and disclosures
+Proof of Loans
+Verified loan reports
+For Everyone
+Careers
+Join the team
+Brand Kit
+Logos and guidelines
+Events
+Meet USD.AI
+Bug Bounty
+Report vulnerabilities
+Explore GLX
+Contact Us
+New research: The Compute Middle Market and its $225B financing need. 
+Read the report
+ 
+Where AI infrastructure meets capital
+Finance your GPU deployment, or put your capital to work funding it.
+Contact Us
+The genesis of the Compute Middle Market
+USD.AI is a debt capital marketplace for compute.
+A large share of the world’s AI compute is deployed by hundreds of GPU cloud operators and AI companies, each financing clusters of $500 million or less against contracts with customers below investment grade. This is the Compute Middle Market, and USD.AI is its most active lender by number of financings.
+We have originated, structured and serviced more than $600 million of GPU-backed loans across 20+ deals for operators in this market,
+ and we give institutions a way to buy into them.
+Our report sizes the market, explains why lenders overlook it, and sets out what it will take to finance the roughly $225 billion of GPU-backed debt we expect it to need from 2027 to 2030.
+Read more about the Compute Middle Market
+Deals financed through USD.AI
+$106M
+NexGen Cloud
+$98.1M
+Duos Edge AI
+British Columbia, Canada
+Featured financing
+$129M
+Asia-Pacific
+Featured financing
+$300M
+$54.4M
+Hydra Host
+$34M
+NexGen Cloud
+$26.8M
+Crucible Capital
+$16.4M
+QumulusAI
+$15.3M
+QumulusAI
+$11.3M
+Ionstream
+USD.AI loan book :
+Total financed: $600M+
+Loans originated: 20+
+Borrowers: 14
+Collateral value: $730M
+Weighted average rate: 11.2%
+Financing requests reviewed: 700+
+Total financed:
+$600M+
+Loans originated:
+20+
+Borrowers:
+14
+Collateral value:
+$730M
+Weighted average rate:
+11.2%
+Financing requests reviewed:
+700+
+Total financed:
+$600M+
+Loans originated:
+20+
+Borrowers:
+14
+Collateral value:
+$730M
+Weighted average rate:
+11.2%
+Financing requests reviewed:
+700+
+GLX – the GPU Loan Exchange
+Connecting institutional capital to compute
+GLX offers all or part of each loan to institutional capital, and buyers choose the loans they buy.
+Performing
+17
+Committed
+4
+Loan
+Principal
+Rate
+B300 [130]
+OH, USA · 36-month term
+$51,382,003
+of $54,404,473
+10.0%
+DGX B300 [74]
+NE, USA · 36-month term
+$31,006,000
+of $31,006,000
+14.7%
+B200 [96]
+Sweden · 36-month term
+$29,325,564
+of $34,055,508
+12.0%
+B300 [72]
+WA, USA · 34-month term
+$20,116,233
+of $25,331,552
+10.0%
+B300 [34]
+PA, USA · 36-month term
+$14,054,044
+of $15,331,685
+12.0%
+H200 [75]
+MO, USA · 34-month term
+$13,138,573
+of $15,484,747
+12.0%
+B200 [32]
+TX, USA · 36-month term
+$9,673,153
+of $11,295,783
+11.5%
+DGX B300 [24]
+NE, USA · 36-month term
+$9,030,408
+of $9,561,608
+15.0%
+B200 [32]
+DE, USA · 36-month term
+$6,956,475
+of $7,500,000
+10.0%
+B200 [38]
+TX, USA · 33-month term
+$6,701,603
+of $8,560,857
+11.5%
+B200 [16]
+TX, USA · 36-month term
+$4,461,007
+of $4,565,270
+13.5%
+B300 [9] / RTX PRO 6000 [18]
+PA, USA · 32-month term
+$3,192,644
+of $3,806,614
+12.0%
+B200 [8]
+France · 31-month term
+$1,481,161
+of $1,836,640
+15.0%
+H200 [4]
+Montreal, CA · 26-month term
+$362,673
+of $471,475
+12.0%
+RTX PRO 6000 [4]
+Montreal, CA · 32-month term
+$224,142
+of $275,867
+13.5%
+RTX PRO 6000 [3]
+Montreal, CA · 33-month term
+$174,487
+of $213,262
+13.5%
+RTX PRO 6000 [3]
+TX, USA · 33-month term
+$146,936
+of $179,589
+15.0%
+Live data from the USD.AI app · As of Dec 25, 2026
+Compute IQ
+A new standard for compute underwriting
+Compute IQ brings institutional rigor to GPU-backed lending, translating fragmented financial, operational and infrastructure data into consistent, comparable credit assessments.
+Compute IQ
+Sample 1 / 3
+Facility agreement
+Senior secured term loan
+Facility amount
+$1,980,000
+Interest rate
+15.0%
+Term
+31 months
+Maturity
+Jan 2029
+Collateral
+8 NVIDIA B200 servers
+Site
+France
+1 / 86
+B200_France_Facility_Agreement.pdf
+86 pages · 4.2 MB
+B200 [8]
+France
+Collateral
+A
+Structure
+A-
+Operator
+B+
+Offtake
+A
+Site
+A-
+Compute IQ grade
+Underwrite with Compute IQ
+Loan
+Facility
+$1,980,000
+Type
+Senior secured term loan
+Interest rate
+15.0%
+Term
+31 months
+Maturity
+Jan 2029
+Repayments
+None yet
+Collateral
+Equipment
+8 NVIDIA B200 servers
+Location
+France
+Illustrative example with sample loans
+Borrow
+View your loans all in one central location
+The USD.AI financing dashboard shows everything you own in one place.
+B300 [36]
+United States
+Paid
+Active
+Model
+Servers
+NVIDIA HGX B300
+36
+Overview
+Loan Schedule
+Repayment Breakdown
+Date
+Principal
+Ending Balance
+Status
+2026-05
+360,094
+9,362,444
+Paid
+2026-06
+360,094
+9,002,350
+Paid
+2026-07
+360,094
+8,642,256
+Paid
+2026-08
+360,094
+8,282,162
+Paid
+2026-09
+360,094
+7,922,068
+Paid
+2026-10
+360,094
+7,561,974
+Scheduled
+2026-11
+360,094
+7,201,880
+Scheduled
+2026-12
+360,094
+6,841,786
+Scheduled
+2027-01
+360,094
+6,481,692
+Scheduled
+10 - 18 
+of 36 rows
+Page 2
+ / 4
+Loan details
+Hardware details
+Showing NVIDIA HGX B300 loan
+Illustrative example with sample loans
+Trusted by capital allocators and AI operators
+November 2026
+In the news
+USD.AI Appoints Affirm and J.P. Morgan Veterans to Lead Capital Markets and Originations
+November 2026
+In the news
+Financing the Compute Middle Market
+: Conor Moore on theCUBE + NYSE Wired
+Transparency across GPU financing and AI infrastructure credit
+Review the loans, eligibility standards, and collateral behind every dollar USD.AI deploys into GPU infrastructure.
+Every loan, itemized
+See each GPU-backed loan's principal, interest rate, and maturity before you invest, alongside the GPUs that secure it.
+Clear eligibility criteria
+Loans qualify on offtake quality, loan-to-value, GPU model, size, and term, so every position meets the same underwriting standard.
+Collateral you can see
+Every listing shows the GPUs securing it, by model and unit count, so the loan book can be checked against real hardware.
+GPU loans built, priced and placed
+Each loan is originated through USD.AI, scored by Compute IQ and structured before it's matched with capital.
+GLX
+GLX offers all or part of each loan to institutional capital, and buyers choose the loans they buy.
+Borrow
+GPU financing, unbiased underwriting, secured by your hardware
+Compute IQ
+Agentic underwriting scoring every deal on a 100-point scale that sets price and rate.
+Earn
+Stake USDai for sUSDai, a share of Earn reflecting income from qualifying GPU loans and reserves.
+CHIP
+The pricing engine for AI debt.
+Not sure where to start?
+Check out our tutorials and product demos to learn more!
+Tutorials
+Latest insights
+All
+Education
+News
+Partnerships
+Product
+December 18, 2026
+USD.AI Upgrades to Chainlink CCIP as Exclusive Cross-Chain Infrastructure for $1B+ in Assets and Deprecates LayerZero
+December 17, 2026
+Lighthouse 2026: USD.AI’s year in review
+December 11, 2026
+Introducing Compute IQ: Consistent Underwriting for GPU Financing
+December 9, 2026
+USD.AI App Update: New sUSDai and Redemptions Pages, Plus a Dashboard Refresh
+December 2, 2026
+USD.AI November Recap: Two Senior Hires and $38M Committed to Corvex
+5 latest articles shown.
+Earn from AI infrastructure 
+Finance your next GPU deployment 
+Earn yield
+Contact Us
+ 
+Products
+Borrow
+GLX
+Compute IQ
+Digital Assets
+CHIP
+Resources
+Documentation
+Blog
+GPULoans
+USD.AI Video
+Calculator
+Contact
+Newsletter
+Brand Kit
+Financing
+GPU Financing
+Underwriting
+Rates
+Terms
+Partners
+Infrastructure
+Fintech
+Integrations
+Become a Partner
+Hardware
+NVIDIA
+AMD
+GPU Glossary
+Server Type
+Safety
+Legal
+Audits
+Security
+Get USD.AI updates
+Subscribe
+* Yield information: Current net and gross APYs are the staking yields reported by the USD.AI app at the displayed observation time. Net APY (CHR) is net APY including any top-up under the CHIP Hurdle Rate (CHR). Under the CHR, the CHIP Foundation intends to support net APY toward 7.00%, subject to available capital. Top-ups come from the Yield Reserve, which is funded over time from GLX gain-on-sale proceeds. The CHR is not a guaranteed minimum, and net APY can fall below 7.00% if capital is not available. Projected gross APY is a forward-looking estimate and may rely on assumptions about loan deployment, borrower performance, reserve or escrow earnings, utilization and fees. Loan APRs describe loan interest rates and are distinct from staking APYs. Figures refresh periodically; a stale or unavailable source is identified beside the metric. No yield or projection is guaranteed. Actual performance may be lower, zero or negative. Withdrawal requests are processed in 30-day cycles and paid in order from available cash. When cash is short, unfilled requests carry into later cycles and payment can take longer. Loan defaults, collateral losses, and smart contract or operational failures can cause losses.
+** All financing subject to underwriting, eligibility and definitive documentation. Application submission begins a review. It does not establish a financing commitment. Calculator results and Compute IQ's sample deal are illustrative scenarios based on the inputs shown, not a financing offer or approval; the final loan amount depends on GPU condition and verification. Listing a system is not a statement of eligibility; equipment and transaction eligibility are reviewed individually.
+Residual-value warranty: where a loan carries one, it may cover part of a shortfall on qualifying server sales, subject to its terms. Coverage may be briefly suspended during a market-wide shock and does not apply when the SPV holding the assets is sold. Holders can lose principal.
+This communication is not directed at residents of the United States, United Kingdom, or other jurisdictions where the distribution of such content may be restricted. The USD.AI Protocol is non-custodial, decentralized software providing structured lending infrastructure. The Protocol does not custody assets, execute trades, or act as a broker, dealer, or investment adviser. Nothing herein constitutes investment advice, a recommendation, or an offer or solicitation to purchase any digital asset. All interactions are executed directly between users and on-chain smart contracts, subject to applicable protocol terms. Participation involves risk including potential loss of funds. Do your own research.
+Product names are trademarks of their owners and imply no partnership or endorsement. 3D hardware renderings are illustrative and may differ from the actual products.
+© 2026 USD.AI. All Rights reserved

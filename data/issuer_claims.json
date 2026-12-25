@@ -1,0 +1,270 @@
+[
+ {
+  "slug": "huma",
+  "project": "Huma",
+  "url": "https://app.huma.finance",
+  "fetched_at": "2026-12-25T12:00:42Z",
+  "http_status": 200,
+  "final_url": "https://app.huma.finance",
+  "chars": 79,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ },
+ {
+  "slug": "ethena-usdtb",
+  "project": "Ethena USDtb",
+  "url": "https://usdtb.money",
+  "fetched_at": "2026-12-25T12:00:44Z",
+  "http_status": 200,
+  "final_url": "https://usdtb.money",
+  "chars": 4709,
+  "aum_dollar_mentions": [],
+  "snippets": [
+   "s deep experience in both the traditional finance and digital asset spaces, facillitating billions of dollars in transactions, building robust technical infrastructure, and providing prem"
+  ]
+ },
+ {
+  "slug": "re",
+  "project": "Re",
+  "url": "https://app.re.xyz",
+  "fetched_at": "2026-12-25T12:00:45Z",
+  "http_status": 429,
+  "error": "HTTPError 429"
+ },
+ {
+  "slug": "r25",
+  "project": "R25",
+  "url": "https://www.r25.xyz/",
+  "fetched_at": "2026-12-25T12:00:46Z",
+  "http_status": 200,
+  "final_url": "https://www.r25.xyz/",
+  "chars": 3253,
+  "aum_dollar_mentions": [
+   "$\n130.76M",
+   "$\n130.76M",
+   "$130.76M"
+  ],
+  "snippets": []
+ },
+ {
+  "slug": "theo-network-thusd",
+  "project": "Theo Network thUSD",
+  "url": "https://app.theo.xyz/",
+  "fetched_at": "2026-12-25T12:00:47Z",
+  "http_status": 200,
+  "final_url": "https://app.theo.xyz/",
+  "chars": 12,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ },
+ {
+  "slug": "ember",
+  "project": "Ember",
+  "url": "https://ember.so/",
+  "fetched_at": "2026-12-25T12:00:48Z",
+  "http_status": 200,
+  "final_url": "https://ember.so/",
+  "chars": 177,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ },
+ {
+  "slug": "valos",
+  "project": "Valos",
+  "url": "https://valos.io/",
+  "fetched_at": "2026-12-25T12:00:49Z",
+  "http_status": 200,
+  "final_url": "https://valos.io/",
+  "chars": 3093,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ },
+ {
+  "slug": "lofty",
+  "project": "Lofty",
+  "url": "https://www.lofty.ai",
+  "fetched_at": "2026-12-25T12:00:50Z",
+  "http_status": 200,
+  "final_url": "https://www.lofty.ai",
+  "chars": 11635,
+  "aum_dollar_mentions": [
+   "$100M",
+   "$36M"
+  ],
+  "snippets": []
+ },
+ {
+  "slug": "frax-usd",
+  "project": "Frax USD",
+  "url": "https://frax.com/",
+  "fetched_at": "2026-12-25T12:00:52Z",
+  "http_status": 200,
+  "final_url": "https://frax.com/",
+  "chars": 8,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ },
+ {
+  "slug": "sky-rwa",
+  "project": "Sky RWA",
+  "url": "https://sky.money/",
+  "fetched_at": "2026-12-25T12:00:53Z",
+  "http_status": 200,
+  "final_url": "https://sky.money/",
+  "chars": 8133,
+  "aum_dollar_mentions": [
+   "$10.78B",
+   "$1.04B"
+  ],
+  "snippets": []
+ },
+ {
+  "slug": "usd-ai",
+  "project": "USD AI",
+  "url": "https://usd.ai/",
+  "fetched_at": "2026-12-25T12:00:54Z",
+  "http_status": 200,
+  "final_url": "https://usd.ai/",
+  "chars": 12533,
+  "aum_dollar_mentions": [
+   "$225B",
+   "$500 million",
+   "$600 million",
+   "$225 billion",
+   "$106M",
+   "$98.1M",
+   "$129M",
+   "$300M"
+  ],
+  "snippets": [
+   "oyed by hundreds of GPU cloud operators and AI companies, each financing clusters of $500 million or less against contracts with customers below investment grade. This is the Compute Midd",
+   "ender by number of financings. We have originated, structured and serviced more than $600 million of GPU-backed loans across 20+ deals for operators in this market, and we give instituti",
+   "lains why lenders overlook it, and sets out what it will take to finance the roughly $225 billion of GPU-backed debt we expect it to need from 2027 to 2030. Read more about the Compute Mi",
+   "cility_Agreement.pdf 86 pages \u00b7 4.2 MB B200 [8] France Collateral A Structure A- Operator B+ Offtake A Site A- Compute IQ grade Underwrite with Compute IQ Loan Facility $1,980,000 T"
+  ]
+ },
+ {
+  "slug": "usual-usd0",
+  "project": "Usual USD0",
+  "url": "https://usual.money",
+  "fetched_at": "2026-12-25T12:00:55Z",
+  "http_status": 200,
+  "final_url": "https://usual.money",
+  "chars": 5144,
+  "aum_dollar_mentions": [],
+  "snippets": [
+   "in By Halborn By Spearbit By Cantina By Sherlock Redistributed Loading... Current TVL Loading... DAO Treasury Loading... Market Cap Loading... Staking APY Loadin",
+   "in By Halborn By Spearbit By Cantina By Sherlock Redistributed Loading... Current TVL Loading... DAO Treasury Loading... Market Cap Loading... Staking APY Loadin",
+   "in By Halborn By Spearbit By Cantina By Sherlock Redistributed Loading... Current TVL Loading... DAO Treasury Loading... Market Cap Loading... Staking APY Loadin",
+   "in By Halborn By Spearbit By Cantina By Sherlock Redistributed Loading... Current TVL Loading... DAO Treasury Loading... Market Cap Loading... Staking APY Loadin",
+   "re & permissionless bankruptcy-remote solution unlinked to traditional bank deposits. TVL Loading... % Collateralization Loading... Supercharge USD0 Toggle to discov"
+  ]
+ },
+ {
+  "slug": "brickken",
+  "project": "Brickken",
+  "url": "https://www.brickken.com",
+  "fetched_at": "2026-12-25T12:00:56Z",
+  "http_status": 200,
+  "final_url": "https://www.brickken.com",
+  "chars": 11474,
+  "aum_dollar_mentions": [
+   "$\n660\nM"
+  ],
+  "snippets": [
+   "rs Key Highlights Unlock institutional-grade tokenization technology + 150 Clients +$ 660 M Total Tokenized Value (TTV) + 40 Countries Served Institutional-grade compliance Securit"
+  ]
+ },
+ {
+  "slug": "kaio",
+  "project": "KAIO",
+  "url": "https://www.kaio.xyz/",
+  "fetched_at": "2026-12-25T12:00:57Z",
+  "http_status": 200,
+  "final_url": "https://kaio.xyz/",
+  "chars": 7902,
+  "aum_dollar_mentions": [
+   "$64.7M",
+   "$18.0 million",
+   "$19.5 million",
+   "$16 million",
+   "$37.3 million",
+   "$37.3 million",
+   "$16 million",
+   "$19.5 million"
+  ],
+  "snippets": [
+   "form Resources Blog Soon Whitepaper Soon Documentation Contact Us Go to app Coming soon TVL MCAS $64.7M MACRO $18.0 million VOLT $19.5 million SCOPE $16 million CASH $37.3 million E",
+   "tepaper Soon Documentation Contact Us Go to app Coming soon TVL MCAS $64.7M MACRO $18.0 million VOLT $19.5 million SCOPE $16 million CASH $37.3 million Explore all assets Go to app Comi",
+   "ntation Contact Us Go to app Coming soon TVL MCAS $64.7M MACRO $18.0 million VOLT $19.5 million SCOPE $16 million CASH $37.3 million Explore all assets Go to app Coming soon KASH\ud83d\udcb0 Is Co",
+   " Go to app Coming soon TVL MCAS $64.7M MACRO $18.0 million VOLT $19.5 million SCOPE $16 million CASH $37.3 million Explore all assets Go to app Coming soon KASH\ud83d\udcb0 Is Coming Permissionles",
+   "oon TVL MCAS $64.7M MACRO $18.0 million VOLT $19.5 million SCOPE $16 million CASH $37.3 million Explore all assets Go to app Coming soon KASH\ud83d\udcb0 Is Coming Permissionless. Institutional-gr"
+  ]
+ },
+ {
+  "slug": "goldfinger",
+  "project": "GoldFinger",
+  "url": "https://goldfinger.finance/",
+  "fetched_at": "2026-12-25T12:00:59Z",
+  "http_status": 200,
+  "final_url": "https://goldfinger.finance/",
+  "chars": 1914,
+  "aum_dollar_mentions": [],
+  "snippets": [
+   "er Start Investing $--/oz Real-time gold price 24.3% Expected Annualized Yield loading... Total Value Locked (TVL) Why Choose GoldFinger? Real Asset Support Each ART token is backed by real gold ass",
+   "--/oz Real-time gold price 24.3% Expected Annualized Yield loading... Total Value Locked (TVL) Why Choose GoldFinger? Real Asset Support Each ART token is backed by real gold assets a"
+  ]
+ },
+ {
+  "slug": "anemoy-capital",
+  "project": "Anemoy Capital",
+  "url": "https://www.anemoy.io",
+  "fetched_at": "2026-12-25T12:01:00Z",
+  "http_status": 200,
+  "final_url": "https://www.anemoy.io",
+  "chars": 1938,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ },
+ {
+  "slug": "paimon",
+  "project": "Paimon",
+  "url": "https://paimon.finance/",
+  "fetched_at": "2026-12-25T12:01:01Z",
+  "http_status": 200,
+  "final_url": "https://www.paimon.finance/",
+  "chars": 2217,
+  "aum_dollar_mentions": [
+   "$23.8M",
+   "$4.2B"
+  ],
+  "snippets": [
+   "Chain Team members previously at Why Paimon Institutional\u2011grade, opened up. $23.8M System TVL $4.2B Cumulative Trading Volume 9,241 Active Wallet Holders 5 Active Products Source: Dun"
+  ]
+ },
+ {
+  "slug": "defa-by-invoicemate",
+  "project": "Defa By InvoiceMate",
+  "url": "https://imdefa.com/",
+  "fetched_at": "2026-12-25T12:01:02Z",
+  "http_status": 200,
+  "final_url": "https://imdefa.com/",
+  "chars": 2666,
+  "aum_dollar_mentions": [],
+  "snippets": [
+   "hing. SettleMate Pay anywhere. One API. Settled instantly. Contact Us C a p i t a l i n M o t i o n Connecting Web3 Capital with the Real Economy Providing Capital for Payment Se",
+   "87.67 Estimated payout at maturity: $100,287.67 Featured In Institutional Partners Hi, I'm AMIGO! I'll walk you through DeFa. Start with this one-minute intro. Capital in motion,"
+  ]
+ },
+ {
+  "slug": "clearpool-tpool",
+  "project": "Clearpool TPOOL",
+  "url": "https://vaults.clearpool.finance/",
+  "fetched_at": "2026-12-25T12:01:04Z",
+  "http_status": 200,
+  "final_url": "https://vaults.clearpool.finance/",
+  "chars": 526,
+  "aum_dollar_mentions": [],
+  "snippets": []
+ }
+]
